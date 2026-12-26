@@ -1,0 +1,6 @@
+# your asks stay on your machine
+*.tsv
+*.csv
+!examples/*.csv
+__pycache__/
+.pytest_cache/

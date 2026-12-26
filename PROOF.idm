@@ -1,0 +1,14 @@
+note ChuuPrioritize proof: swapping two neighbouring asks i and j (weights w, minutes p)
+step ij_done is p_i plus p_j
+step ij_first is w_i times p_i
+step ij_second is w_j times ij_done
+step ij_total is ij_first plus ij_second
+step ji_first is w_j times p_j
+step ji_second is w_i times ij_done
+step ji_total is ji_first plus ji_second
+step change is ij_total minus ji_total
+step left is w_j times p_i
+step right is w_i times p_j
+step cross is left minus right
+claim change same as cross
+note [R] The change in total weighted waiting is w_j p_i minus w_i p_j. So with positive minutes, putting the larger weight per minute first never costs more.
